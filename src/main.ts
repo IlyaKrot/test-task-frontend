@@ -1,5 +1,10 @@
 import { createApp } from 'vue'
-import './style.css'
-import App from './App.vue'
+import { createPinia } from 'pinia'
+import App from './app/App.vue'
+import { vuetify } from './app/providers/vuetify'
+import '@/app/styles/index.css'
 
-createApp(App).mount('#app')
+createApp(App)
+    .use(createPinia())
+    .use(vuetify)
+    .mount('#app')

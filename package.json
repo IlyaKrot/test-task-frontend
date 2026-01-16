@@ -1,5 +1,5 @@
 {
-  "name": "test-front",
+  "name": "test-task",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,7 +9,12 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "vue": "^3.5.24"
+    "@mdi/font": "^7.4.47",
+    "normalize.css": "^8.0.1",
+    "pinia": "^3.0.4",
+    "vite-plugin-vuetify": "^2.1.2",
+    "vue": "^3.5.24",
+    "vuetify": "^3.11.6"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
